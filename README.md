@@ -5,7 +5,7 @@ Run [AcuityScan](https://acuityscan.com) website security, accessibility, perfor
 Compatible with Claude Desktop, Cursor, Continue, and any other MCP client.
 
 ```text
-You:    Is yourpghtech.com missing any email-auth records?
+You:    Is acme.com missing any email-auth records?
 Claude: [calls acuityscan_email] → Your DMARC policy is "none" (monitor
         only). SPF is configured. DKIM selectors not found at the 16
         common locations — confirm with your mail provider…
